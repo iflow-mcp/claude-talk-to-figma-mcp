@@ -1,5 +1,5 @@
 {
-  "name": "claude-talk-to-figma-mcp",
+  "name": "@iflow-mcp/claude-talk-to-figma-mcp",
   "description": "Claude Desktop Talk to Figma MCP",
   "version": "0.6.1",
   "module": "dist/talk_to_figma_mcp/server.js",
